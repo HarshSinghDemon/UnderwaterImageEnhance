@@ -1,0 +1,17 @@
+# Virtual environments
+venv/
+underwater-env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Large dataset & generated outputs
+data/
+runs/
+outputs/
+.vscode/
+
+# Ignore resume checkpoint, keep best model
+checkpoints/last.pth
