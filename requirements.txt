@@ -1,19 +1,14 @@
-# Core Deep Learning
 torch
 torchvision
-torchaudio
 
-# Image Processing
 opencv-python
 numpy
 Pillow
 scikit-image
 
-# Web UI & Visualization
 streamlit
 matplotlib
 
-# Utilities & Logging
 tqdm
 tensorboard
 kagglehub
